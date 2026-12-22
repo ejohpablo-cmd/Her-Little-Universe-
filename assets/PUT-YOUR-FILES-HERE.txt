@@ -1,0 +1,5 @@
+Put these files in this folder, with exactly these names:
+hero-background.jpg   (top section only)
+main-background.jpg   (rest of the website, a different picture)
+memory-1.jpg to memory-6.jpg
+our-song.mp3
