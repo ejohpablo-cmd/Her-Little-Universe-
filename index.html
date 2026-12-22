@@ -10,13 +10,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Her Little Universe — For Happiness">
 <meta property="og:description" content="A thousand little reasons to celebrate you.">
-<meta property="og:image" content="https://my-delight.netlify.app/assets/share-preview.png">
+<meta property="og:image" content="https://YOUR-DOMAIN.com/assets/share-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Her Little Universe — For Happiness">
 <meta name="twitter:description" content="A little universe made with love, just for Happiness.">
-<meta name="twitter:image" content="https://my-delight.netlify.app/assets/share-preview.png">
+<meta name="twitter:image" content="https://YOUR-DOMAIN.com/assets/share-preview.png">
 <style>
 :root {
   --bg: #09090d;
@@ -1108,7 +1108,7 @@ body::before {
 
 <button class="music" id="musicBtn">♫ Play our song</button>
 
-<audio id="bgMusic" loop preload="auto">
+<audio id="bgMusic" loop preload="none">
   <source src="assets/our-song.mp3" type="audio/mpeg">
 </audio>
 
@@ -1250,15 +1250,15 @@ function stopWaiting() {
   document.removeEventListener("keydown", startOnFirstTouch, true);
 }
 
-window.addEventListener("load", () => {
-  setTimeout(() => $("splash").classList.add("hide"), 2350);
+(() => {
+  setTimeout(() => $("splash").classList.add("hide"), 1200);
   setTimeout(() => {
     startSong().catch(() => {
       document.addEventListener("click", startOnFirstTouch, true);
       document.addEventListener("keydown", startOnFirstTouch, true);
     });
-  }, 2350);
-});
+  }, 1200);
+})();
 
 $("letterText").innerHTML = "";
 const letterParts = document.createElement("div");
